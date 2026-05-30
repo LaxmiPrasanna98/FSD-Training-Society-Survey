@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 1%;
+            padding: 10%;
+            align-items: center;
+        }
+      .conatiner{
+        padding: 1%;
+        background-color: cadetblue;
+        text-align: center;
+      }
+      .section{
+        padding: 1%;
+        /*margin: 1%;*/
+        /*<!--background-color: rgb(226, 43, 125);-->*/
+        border-color: aqua;
+      }
+      button{
+        padding-top: 10px;
+        padding-bottom: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+
+    </style>
+</head>
+<body>
+   <div class="conatiner">
+    <h1>Society Survey</h1>
+    <form>
+        
+        <div class="section">
+        <label><b>Cleanliness satisfaction:</b></label><br>
+        <input type="radio" name="clean">Excellent
+        <input type="radio" name="clean">Good
+        <input type="radio" name="clean">Poor
+        </div>
+        <div class="section">
+        <label><b>Security service feedback:</b></label><br>
+        <input type="checkbox">CCTV Monitoring<br>
+        <input type="checkbox"> Night Security<br>
+        <input type="checkbox">Driving checking<br>
+        </div>
+         <div class="section">
+        <label><b>Parking issues:</b></label><br>
+       <select>
+        <option>Select issues</option>
+        <option>No enough space</option>
+        <option>Improper parking</option>
+        <option>No Issues</option>
+       </select>
+        </div>
+   <div class="section">
+                <label><b>Water Supply Feedback:</b></label><br>
+
+                <input type="radio" name="water"> Regular
+                <input type="radio" name="water"> Irregular
+            </div>
+             <div class="section">
+                <label><b>Maintenance quality :</b></label><br>
+                <select>
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Poor</option>
+                </select>
+                </div>
+                <div class="section">
+                    <label><b>Suggestion Box:</b></label><br>
+                    <textarea placeholder="Enter your sugestions"></textarea>
+                </div>
+                 <button type="submit">Submit Survey button </button>
+    </form>
+   </div>
+</body>
+</html>

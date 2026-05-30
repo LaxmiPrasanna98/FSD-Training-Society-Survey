@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        background-color: antiquewhite;
+        margin: 80px;
+        
+
+    }
+    h1{
+        text-align: center;
+    padding: 10px;
+    }
+    .card{
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px rgba(1,1,1,1);
+        transition: 0.3s;
+        font-size: large;
+        text-align: center;
+        margin:100px;
+    }
+    h2{
+        padding: 10px;
+    }
+    .card:hover{
+       transform: translateY(-5px) ; 
+    }
+    .submit-btn{
+   background-color: rgb(0, 153, 255);
+   border-radius: 10px;
+   padding:20px;
+   width:30%;
+   display:block;
+   margin:40px auto; 
+}
+
+</style>
+<body>
+   <div class="container">
+    <h1>Society Committee Election 2026</h1>
+    <form>
+    <div class="card">
+        <h2>Candidate1</h2>
+        <p><strong>Name:</strong>Rajesh Kumar</p>
+        <p><strong>Flat Number:</strong>A-101</p>
+        <p><strong>Position Applied For:</strong>President</p>
+        <p><strong>Manifesto:</strong>Improve society maintenance, increase transparency, and organize community events</p>
+       
+       <div class="vote-option">
+                <input type="radio" id="candidate1" name="candidate" value="Rajesh Kumar">
+                <label for="candidate1">Select Candidate</label>
+            </div>
+    </div>
+    <div class="card">
+        <h2>Candidate2</h2>
+        <p><strong>Name:</strong>Priya Sharma</p>
+        <p><strong>Flat Number:</strong>B-205</p>
+        <p><strong>Position Applied For:</strong>President</p>
+        <p><strong>Manifesto:</strong>Focus on security improvements, cleanliness, and resident welfare programs.</p>
+       
+       <div class="vote-option">
+                <input type="radio" id="candidate2" name="candidate" value="Priya Sharma">
+                <label for="candidate1">Select Candidate</label>
+            </div>
+    </div>
+    <div class="card">
+        <h2>Candidate3</h2>
+        <p><strong>Name:</strong>Amit Verma </p>
+        <p><strong>Flat Number:</strong>C-312</p>
+        <p><strong>Position Applied For:</strong>President</p>
+        <p><strong>Manifesto:</strong>Enhance facilities, optimize maintenance costs, and promote community engagement</p>
+       <div class="vote-option">
+                <input type="radio" id="candidate1" name="candidate" value="Amit Verma">
+                <label for="candidate1">Select Candidate</label>
+            </div>
+    </div>
+    <button type="submit" class="submit-btn">Submit Vote</button>
+    </form>
+   </div> 
+</body>
+</html>

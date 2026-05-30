@@ -5,24 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-       
+      *{
+        margin:0px;
+        padding:0px;
+      }
+       h1{
+        background-color: chocolate;
+        text-align: center;
+          width: 40%;
+     margin: auto;
+      padding: 20px;
+       }
+       input{
+        margin: 5px;
+       }
+       .format{
+        background-color: beige;
+        text-align: center;
+         width: 40%;
+     margin: auto;
+      padding: 20px;
+        
+       }
+       footer{
+        text-align: center;
+        background-color: darkturquoise;
+        padding-top: 10px;
+        padding-bottom: 10px;
+          width: 40%;
+     margin: auto;
+      padding: 20px;
+       }
     </style>
 </head>
 <body>
     <header>
         <h1>Registeration Page</h1>
     </header>
-    <main>
-      <form action=" " method ="get">
+    <main class="format">
+      <form action="" method ="get">
         Full name:<input type="text" required><br>
         Flat / House Number:<input type="text" required><br>
         Email :<input type="email" required><br>
         Mobile Number:<input type="tel" required><br>
         Password :<input type="password" required><br>
         Confirm Password :<input type="password" required><br>
-        Resident Type: <input 
+        Resident Type: <input type="radio" name="resident" value="owner" required>Owner
+        <input type="radio" name="resident" value="tenant" required>Tenant<br> 
+        Register button:<input type="submit" value="register">
       </form>
     </main>
+    <footer>
+      <p>&copy;Registeration Form.All Rights are Reserved</p>
+    </footer>
     
 </body>
 </html>

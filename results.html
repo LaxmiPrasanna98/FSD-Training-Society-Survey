@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poll Results</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        padding:30px;
+    }
+
+    .container{
+        max-width:900px;
+        margin:auto;
+        background:white;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h1{
+        text-align:center;
+        color:#333;
+        margin-bottom:20px;
+    }
+
+    .winner{
+        background:#d4edda;
+        border-left:6px solid green;
+        padding:15px;
+        margin-bottom:25px;
+        border-radius:5px;
+    }
+
+    .winner h2{
+        color:green;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px;
+    }
+
+    table, th, td{
+        border:1px solid #ccc;
+    }
+
+    th{
+        background:#007bff;
+        color:white;
+        padding:12px;
+    }
+
+    td{
+        padding:12px;
+        text-align:center;
+    }
+
+    .progress-container{
+        width:100%;
+        background:#ddd;
+        border-radius:20px;
+        overflow:hidden;
+        height:20px;
+    }
+
+    .progress-bar{
+        height:20px;
+        text-align:center;
+        color:white;
+        line-height:20px;
+        font-size:12px;
+    }
+
+    .rajesh{
+        width:45%;
+        background:#28a745;
+    }
+
+    .priya{
+        width:35%;
+        background:#17a2b8;
+    }
+
+    .amit{
+        width:20%;
+        background:#ffc107;
+        color:black;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Society Committee Election 2026 - Poll Results</h1>
+
+    <div class="winner">
+        <h2>🏆 Winner: Rajesh Kumar</h2>
+        <p>Received the highest number of votes in the election.</p>
+    </div>
+
+    <table>
+        <tr>
+            <th>Candidate Name</th>
+            <th>Votes Received</th>
+            <th>Vote Percentage</th>
+            <th>Progress</th>
+        </tr>
+
+        <tr>
+            <td>Rajesh Kumar</td>
+            <td>450</td>
+            <td>45%</td>
+            <td>
+                <div class="progress-container">
+                    <div class="progress-bar rajesh">45%</div>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Priya Sharma</td>
+            <td>350</td>
+            <td>35%</td>
+            <td>
+                <div class="progress-container">
+                    <div class="progress-bar priya">35%</div>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Amit Verma</td>
+            <td>200</td>
+            <td>20%</td>
+            <td>
+                <div class="progress-container">
+                    <div class="progress-bar amit">20%</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

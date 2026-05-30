@@ -4,19 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+            padding: 0px;
+        }
+        h1{
+            background-color: brown;
+            text-align: center;
+        }
+      main{
+        background-color: darksalmon;
+      }
+      .format{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+card{
+    display: block;
+    width: 250px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.wel{
+    width: 100%;
+    text-align: center;
+}
+
+      footer{
+        text-align: center;
+        background-color: gray;
+        padding:10px
+          }
+      
+    </style>
 </head>
 <body>
     <header>
         <h1>User Dashboard</h1>
     </header>
-    <main calss="format">
-        <h3>Welcome resident message </h3>
+    <main class="format">
+      <h3 class="wel">Welcome Resident message </h3>
         <card>
             <h4>Active Surveys </h4>
 <p>Active Surveys are surveys that are currently available for users to participate in. They help collect feedback, opinions, and responses from users for research, events, services, or improvement purposes. Users can access and submit these surveys before the survey deadline ends.</p>
         </card>
+           <card>
         <h4>Active Polls  </h4>
-                <card>
+             
                     <p>
                    Active Polls are polls that are currently open for users to vote or share their opinions. They are used to quickly gather public choices, preferences, or decisions on a particular topic. Users can participate in active polls until the voting period ends.
                     </p>
@@ -41,7 +80,18 @@ Candidates are individuals who participate in an election, poll, or selection pr
 Recent Announcements provide the latest updates, news, and important information related to surveys, polls, events, or system activities. They help users stay informed about new features, deadlines, upcoming activities, and important notices.
 </p>
         </card>
+        <card>
+            <h4>
+           Election timeline 
+            </h4>
+            <p>
+The Election Timeline displays the important stages and dates of the election process, including nominations, campaign periods, voting dates, and result announcements. It helps users stay informed about upcoming events and ensures transparency throughout the election process.
+            </p>
+        </card>
 
     </main>
+    <footer>
+        &copy;2026 User Dashboard. All rights  Reserved!!!
+    </footer>
 </body>
 </html>
